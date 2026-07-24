@@ -1,0 +1,127 @@
+[
+  {
+    "id": "land-surveying",
+    "title": "LAND SURVEYING & MAPPING",
+    "icon": "Map",
+    "description": "With over 30 years of excellence, our Land Survey Department is a recognized leader in land surveying services, delivering high-precision, reliable, and cost-effective surveying solutions across the region. Backed by a team of highly skilled and experienced land surveyors, we consistently provide results that meet international quality standards and exceed client expectations. Whether supporting infrastructure development, construction projects, urban planning, or property development, we deliver dependable surveying services tailored to project-specific requirements.",
+    "features": [
+      "Land Surveying & Leveling",
+      "Topographic Surveys (All Types)",
+      "Corridor Alignment Surveys & Profiling",
+      "Cadastral & Boundary Surveys",
+      "Land Demarcation Services",
+      "Construction Setting-Out Surveys",
+      "Digital Terrain Modeling (DTM)",
+      "Settlement & Deformation Monitoring",
+      "Earthworks Volume Calculations",
+      "As-Built Surveys"
+    ]
+  },
+  {
+    "id": "gis",
+    "title": "GEOPHYSICAL & GEOGRAPHIC INFORMATION SYSTEMS",
+    "icon": "Globe",
+    "description": "We offer a comprehensive range of geophysical surveying and GIS interpretation services to support geotechnical, civil engineering, and infrastructure projects. Our geophysical methods are widely used to evaluate the engineering properties of soils and bedrock, providing critical input for the design of foundations, piles, earthworks, and underground structures. By combining state-of-the-art equipment, rigorous QA/QC procedures, and advanced software, PGT delivers accurate, reliable, and actionable subsurface and spatial insights.",
+    "features": [
+      "Multichannel Analysis of Surface Waves (MASW)",
+      "Crosshole & Downhole Seismic Surveys",
+      "Electrical Resistivity Tomography (ERT)",
+      "Ground Penetrating Radar (GPR)",
+      "Geodatabase Design & Spatial Analysis",
+      "Subsurface Stratigraphy Mapping"
+    ]
+  },
+  {
+    "id": "architecture-engineering",
+    "title": "ARCHITECTURE & ENGINEERING (AEC)",
+    "icon": "Building2",
+    "description": "From conceptual design to construction execution, our architecture and engineering services provide comprehensive end-to-end support for infrastructure projects. We specialize in providing robust civil and structural design planning for modern urban environments, ensuring safety and compliance with international standards.",
+    "features": [
+      "Site planning and development",
+      "Construction project management",
+      "Quantity surveying and cost estimation",
+      "BIM Modelling & Coordination",
+      "Revit Model Design",
+      "3D, 4D and 5D Design Modelling for Buildings",
+      "Infrastructure Design Services"
+    ]
+  },
+  {
+    "id": "software-web-dev",
+    "title": "SOFTWARE & WEB DEVELOPMENT",
+    "icon": "Laptop",
+    "description": "Our specialized in-house development team builds custom web applications, APIs, and business process automation tools designed to seamlessly integrate geospatial and engineering data into your enterprise workflows. We deliver robust backend architecture combined with intuitive, interactive frontend dashboards.",
+    "features": [
+      "Custom Web Applications",
+      "Mobile App Development",
+      "Web GIS Dashboards",
+      "API Development & Integration",
+      "Enterprise Database Solutions"
+    ]
+  },
+  {
+    "id": "remote-sensing",
+    "title": "REMOTE SENSING",
+    "icon": "Satellite",
+    "description": "Leveraging high-resolution satellite imagery and advanced processing algorithms, we automate feature extraction, monitor environmental changes, and analyze massive geographic areas with incredible speed and accuracy. This reduces the need for manual ground surveys and accelerates project timelines.",
+    "features": [
+      "Land-use / Land cover mapping",
+      "Image classification & data fusion",
+      "Feature extraction and edge detection",
+      "3D terrain modeling",
+      "Environmental monitoring"
+    ]
+  },
+  {
+    "id": "autocad-aec",
+    "title": "AUTO CAD DRAFTING",
+    "icon": "Settings",
+    "description": "Our specialized CAD and drafting experts create highly accurate digital representations of physical infrastructure and topographic data. We specialize in producing detailed shop drawings, underground utility tracing, and precise as-built digitization for heavy civil engineering projects.",
+    "features": [
+      "2D/3D AutoCAD Drafting",
+      "As-built updates and digitizations",
+      "Underground Cable Tracing",
+      "Clash Detection & Resolution",
+      "Shop Drawings for Civil Works"
+    ]
+  },
+  {
+    "id": "drone-mapping",
+    "title": "DRONE MAPPING / UAV",
+    "icon": "Plane",
+    "description": "By utilizing advanced Unmanned Aerial Vehicles (UAVs) equipped with state-of-the-art LiDAR and photogrammetry sensors, we capture high-resolution imagery and dense point clouds over vast, inaccessible terrains safely and efficiently.",
+    "features": [
+      "High-resolution aerial photography",
+      "Photogrammetry & Orthomosaics",
+      "Volumetric Analysis",
+      "LiDAR point cloud generation",
+      "Thermal Imaging & Inspection"
+    ]
+  },
+  {
+    "id": "machine-learning-ai",
+    "title": "GIS MACHINE LEARNING & AI",
+    "icon": "BrainCircuit",
+    "description": "We push the boundaries of spatial analysis by integrating Artificial Intelligence. Using deep neural networks and machine learning, we automate spatial clustering, predict urban growth patterns, and execute real-time anomaly detection across vast datasets.",
+    "features": [
+      "Predictive Modeling",
+      "Automated Classification (LULC)",
+      "Smart City Optimization",
+      "Geo-AI Applications",
+      "Big Data Analytics"
+    ]
+  },
+  {
+    "id": "utilities",
+    "title": "UTILITIES & ENERGY",
+    "icon": "Crosshair",
+    "description": "Critical underground and above-ground infrastructure requires unparalleled precision. We provide robust network mapping, asset management, and geodatabase design for water, electricity, sewerage, and complex oil & gas pipeline systems.",
+    "features": [
+      "Utilities Network Mapping",
+      "Geodatabase design & Asset management",
+      "Leak detection in water networks",
+      "Oil and gas infrastructure mapping",
+      "Utility GIS applications"
+    ]
+  }
+]

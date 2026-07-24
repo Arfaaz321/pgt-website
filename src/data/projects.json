@@ -1,0 +1,218 @@
+[
+    {
+        "id": "project-1",
+        "title": "SURVEY/CAD DATA CONVERSION TO GIS",
+        "client": "DRM",
+        "category": "GIS Mapping",
+        "location": "Abu Dhabi, United Arab Emirates",
+        "image": "1.png"
+    },
+    {
+        "id": "project-2",
+        "title": "SURVEY/CAD DATA CONVERSION TO GIS",
+        "client": "DRM",
+        "category": "GIS Mapping",
+        "location": "Abu Dhabi, United Arab Emirates",
+        "image": "2.png"
+    },
+    {
+        "id": "project-3",
+        "title": "OIL & GAS PIPELINE NETWORK MODELING IN GIS",
+        "client": "ADNOC",
+        "category": "GIS Mapping",
+        "location": "Abu Dhabi, United Arab Emirates",
+        "image": "3.png"
+    },
+    {
+        "id": "project-4",
+        "title": "UTILITY NETWORK MAPPING",
+        "client": "SWS",
+        "category": "Surveying",
+        "location": "Abu Dhabi, United Arab Emirates",
+        "image": "4.png"
+    },
+    {
+        "id": "project-5",
+        "title": "DRONE MAPPING AND DATA PROCESSING",
+        "client": "Various",
+        "category": "Surveying",
+        "location": "DRONE MAPPING & ANALYSIS",
+        "image": "5.png"
+    },
+    {
+        "id": "project-6",
+        "title": "DATA DIGITIZATION AND GEO-REFERENCING",
+        "client": "Various",
+        "category": "Surveying",
+        "location": "United States",
+        "image": "6.png"
+    },
+    {
+        "id": "project-7",
+        "title": "OBJECT DETECTION & SEGMENTATION",
+        "client": "Various",
+        "category": "Surveying",
+        "location": "REMOTE SENSING",
+        "image": "7.png"
+    },
+    {
+        "id": "project-8",
+        "title": "ORTHO MOSAIC AND 3D ELEVATION MODEL",
+        "client": "REMOTE SENSING",
+        "category": "Surveying",
+        "location": "United Arab Emirates",
+        "image": "8.png"
+    },
+    {
+        "id": "project-9",
+        "title": "DEM - DSM - 3D CONTOURING",
+        "client": "REMOTE SENSING",
+        "category": "Surveying",
+        "location": "United Arab Emirates",
+        "image": "9.png"
+    },
+    {
+        "id": "project-10",
+        "title": "Drone Data Processing & Feature Extraction",
+        "client": "Abu Dhabi",
+        "category": "Surveying",
+        "location": "United Arab Emirates",
+        "image": "10.png"
+    },
+    {
+        "id": "project-11",
+        "title": "CARTOGRAPHIC GIS MAPPING AND DESIGN",
+        "client": "Various",
+        "category": "GIS Mapping",
+        "location": "Global",
+        "image": "11.png"
+    },
+    {
+        "id": "project-12",
+        "title": "EMERGENCY RESPONSE MAPPING SOLUTION IN GIS",
+        "client": "Various",
+        "category": "GIS Mapping",
+        "location": "Global",
+        "image": "12.png"
+    },
+    {
+        "id": "project-13",
+        "title": "Mine Mapping - LIDAR & Drone Data Processing &",
+        "client": "Classification",
+        "category": "Surveying",
+        "location": "Saudi Arabia",
+        "image": "13.png"
+    },
+    {
+        "id": "project-14",
+        "title": "BIM MODELLING - BIM OBJECT CREATION - EXECUTION",
+        "client": "Various",
+        "category": "BIM Modelling",
+        "location": "ARCHITECTURE ENGINEERING & CONSULTANCY",
+        "image": "14.png"
+    },
+    {
+        "id": "project-15",
+        "title": "BIM MODELLING - 3D - 4D - 5D",
+        "client": "Desert Mountain Resort",
+        "category": "BIM Modelling",
+        "location": "Saudi Arabia",
+        "image": "15.png"
+    },
+    {
+        "id": "project-16",
+        "title": "BIM MODELLING - UTILITIES NETWORK MAPPING",
+        "client": "Various",
+        "category": "BIM Modelling",
+        "location": "Kingdom of Saudi Arabia",
+        "image": "16.png"
+    },
+    {
+        "id": "project-17",
+        "title": "BIM MODELLING - ARCHITECTURAL ENGINEERING",
+        "client": "LOD 400",
+        "category": "BIM Modelling",
+        "location": "500",
+        "image": "17.png"
+    },
+    {
+        "id": "project-18",
+        "title": "BIM MODELLING - ARCHITECTURAL ENGINEERING",
+        "client": "Various",
+        "category": "BIM Modelling",
+        "location": "LOD 400",
+        "image": "18.png"
+    },
+    {
+        "id": "project-19",
+        "title": "BIM MODELLING - ARCHITECTURAL ENGINEERING",
+        "client": "Various",
+        "category": "BIM Modelling",
+        "location": "ENTRY SIGNAGE",
+        "image": "19.png"
+    },
+    {
+        "id": "project-20",
+        "title": "GIS - BIM Integration & Dashboard Development Project",
+        "client": "Madinah",
+        "category": "GIS Mapping",
+        "location": "Saudi Arabia",
+        "image": "20.png"
+    },
+    {
+        "id": "project-21",
+        "title": "Drone Flight Docking and Mapping Systed",
+        "client": "Various",
+        "category": "Surveying",
+        "location": "Ireland & Canada",
+        "image": "21.png"
+    },
+    {
+        "id": "project-22",
+        "title": "GIS INTERACTIVE WEB & MOBILE DASHBOARD",
+        "client": "DEVELOPMENT",
+        "category": "GIS Mapping",
+        "location": "Global",
+        "image": "22.png"
+    },
+    {
+        "id": "project-23",
+        "title": "CEMETRY MANAGEMENT SOLUTION",
+        "client": "Various",
+        "category": "Surveying",
+        "location": "United States",
+        "image": "23.png"
+    },
+    {
+        "id": "project-24",
+        "title": "Mall Tour Navigation KIOSK Application Development",
+        "client": "Omar Mall",
+        "category": "Surveying",
+        "location": "Saudi Arabia",
+        "image": "24.png"
+    },
+    {
+        "id": "project-25",
+        "title": "3D Animated Global Visualization Application",
+        "client": "Development",
+        "category": "Surveying",
+        "location": "Nepal",
+        "image": "25.png"
+    },
+    {
+        "id": "project-26",
+        "title": "Data Analytics and Power BI Custom Dashboard",
+        "client": "Development",
+        "category": "Surveying",
+        "location": "Global Projects",
+        "image": "26.png"
+    },
+    {
+        "id": "project-27",
+        "title": "Microsoft SharePoint Complete Eco System Development -",
+        "client": "System Integration",
+        "category": "Surveying",
+        "location": "List Development",
+        "image": "27.png"
+    }
+]
