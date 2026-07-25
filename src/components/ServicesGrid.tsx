@@ -42,7 +42,7 @@ export default function ServicesGrid({ limit, compact = false }: { limit?: numbe
             
             if (compact) {
               return (
-                <Link href="/services" key={idx}>
+                <Link href={`/services/${svc.id}`} key={idx} style={{ textDecoration: 'none' }}>
                   <motion.div 
                     className="glass-panel" 
                     style={{ padding: '24px', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', height: '100%' }}
@@ -53,7 +53,15 @@ export default function ServicesGrid({ limit, compact = false }: { limit?: numbe
                     whileHover={{ y: -5, boxShadow: "0 15px 30px -10px rgba(16,185,129,0.2)", borderColor: "var(--primary-accent)" }}
                   >
                     <IconComponent size={36} color="var(--primary-accent)" style={{ marginBottom: '16px' }} />
-                    <h3 style={{ fontSize: '18px', margin: 0 }}>{svc.title}</h3>
+                    <h3 style={{ fontSize: '18px', margin: '0 0 12px 0' }}>{svc.title}</h3>
+                    {svc.description && (
+                      <p style={{ 
+                        color: 'var(--text-secondary)', fontSize: '14px', lineHeight: '1.5',
+                        display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden', textOverflow: 'ellipsis'
+                      }}>
+                        {svc.description}
+                      </p>
+                    )}
                   </motion.div>
                 </Link>
               );
@@ -83,7 +91,10 @@ export default function ServicesGrid({ limit, compact = false }: { limit?: numbe
                   </div>
                   
                   {svc.description && (
-                    <p style={{ color: 'var(--text-secondary)', fontSize: '15px', lineHeight: '1.6', marginBottom: '24px' }}>
+                    <p style={{ 
+                      color: 'var(--text-secondary)', fontSize: '15px', lineHeight: '1.6', marginBottom: '24px',
+                      display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden', textOverflow: 'ellipsis'
+                    }}>
                       {svc.description}
                     </p>
                   )}

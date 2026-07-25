@@ -3,15 +3,22 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 
 const partners = [
-  { name: "Sharjah Municipality", logo: "/Client logos/shjmun-logo-website-removebg-preview.png" },
   { name: "Abu Dhabi Municipality", logo: "/Client logos/Abu_Dhabi_City_Municipality-removebg-preview.png" },
   { name: "Al Dhafrah Municipality", logo: "/Client logos/Al_Dhafrah_Region_Municipality_logo-removebg-preview.png" },
-  { name: "Dubai Municipality", logo: "/Client logos/Screenshot_2026-07-17_111824-removebg-preview.png" },
-  { name: "Warrior Group", logo: "/Client logos/Screenshot_2026-07-17_111906-removebg-preview.png" },
-  { name: "Digital Blue Form", logo: "/Client logos/Screenshot_2026-07-17_112010-removebg-preview.png" },
-  { name: "NAEL & BIN HARMAL", logo: "/Client logos/Screenshot_2026-07-17_112018-removebg-preview.png" },
-  { name: "Client 8", logo: "/Client logos/Screenshot_2026-07-17_112024-removebg-preview.png" },
-  { name: "Client 9", logo: "/Client logos/Screenshot_2026-07-17_112031-removebg-preview.png" }
+  { name: "Capital Surveys", logo: "/Client logos/Capital Surevey logo.png" },
+  { name: "City Surveys", logo: "/Client logos/City Surveys.png" },
+  { name: "Urban Planning & Municipalities", logo: "/Client logos/Department of Urban Planning and Municiplaities.png" },
+  { name: "Digital Blue Form", logo: "/Client logos/Digital_Blue_Form.png" },
+  { name: "Red Oak Evergreen Cemetery", logo: "/Client logos/Red Oak Evergreen Cemetery.png" },
+  { name: "Sharjah Municipality", logo: "/Client logos/Sharjah Municipality.png" },
+  { name: "Taqa Water Solutions", logo: "/Client logos/Taqa_Water_Solutions_logo.png" },
+  { name: "Tornado Group", logo: "/Client logos/Tornado Group.png" },
+  { name: "Warrior Group", logo: "/Client logos/Warrior Groups.png" },
+  { name: "Baynunah Laboratories", logo: "/Client logos/baynunah laboratories.png" },
+  { name: "Dubai Municipality", logo: "/Client logos/dubai municipality logo.png" },
+  { name: "Geo Aerospace", logo: "/Client logos/geoaerospace logo.png" },
+  { name: "Professionals Arabia", logo: "/Client logos/professionals_arabia_logo.png" },
+  { name: "Tristar Engineering", logo: "/Client logos/tristarengineering_logo.png" }
 ];
 
 export default function PartnersSlider() {
@@ -47,19 +54,22 @@ export default function PartnersSlider() {
             <motion.div 
               key={idx} 
               style={{ 
-                display: 'flex', alignItems: 'center', justifyContent: 'center', 
-                height: '100px', minWidth: '150px', cursor: 'pointer', position: 'relative'
+                display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', 
+                height: '140px', minWidth: '150px', cursor: 'pointer', position: 'relative', gap: '12px'
               }}
-              whileHover={{ scale: 1.15 }}
+              whileHover={{ scale: 1.1 }}
             >
               <img 
                 src={partner.logo} 
                 alt={partner.name} 
                 style={{ 
-                  maxHeight: '100%', maxWidth: '200px', objectFit: 'contain',
+                  maxHeight: '80px', maxWidth: '180px', objectFit: 'contain',
                   filter: 'drop-shadow(0px 4px 6px rgba(0,0,0,0.05))'
                 }} 
               />
+              <span style={{ fontSize: '14px', fontWeight: 600, color: 'var(--text-secondary)' }}>
+                {partner.name}
+              </span>
             </motion.div>
           ))}
         </div>

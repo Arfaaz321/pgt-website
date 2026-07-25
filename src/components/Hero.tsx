@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section className="section" style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', position: 'relative', overflow: 'hidden', paddingTop: '120px' }}>
 
-      <div className="container" style={{ display: 'flex', alignItems: 'center', gap: '40px', flexWrap: 'wrap' }}>
+      <div className="container" style={{ display: 'flex', alignItems: 'center', gap: '40px', flexWrap: 'nowrap' }}>
         
         <motion.div 
           style={{ flex: '1 1 600px' }}

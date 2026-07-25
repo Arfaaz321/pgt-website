@@ -41,9 +41,9 @@ export default function Navbar() {
         style={{ position: 'fixed', width: '100%', top: 0, zIndex: 1000, padding: '16px 0' }}
       >
         <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '12px', textDecoration: 'none' }}>
-            <img src="/logo backgroud removed.png" alt="Professional Geo Tech Logo" style={{ height: '48px', width: 'auto' }} />
-            <span style={{ fontSize: '18px', fontWeight: 600, color: 'var(--text-primary)', letterSpacing: '-0.5px' }}>
+          <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '16px', textDecoration: 'none' }}>
+            <img src="/logo backgroud removed.png" alt="Professional Geo Tech Logo" style={{ height: '72px', width: 'auto' }} />
+            <span style={{ fontSize: '20px', fontWeight: 700, color: 'var(--text-primary)', letterSpacing: '-0.5px' }}>
               Professional Geo Tech Services FZC LLC
             </span>
           </Link>

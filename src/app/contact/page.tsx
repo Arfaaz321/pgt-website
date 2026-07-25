@@ -89,17 +89,7 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <div className="glass-panel" style={{ padding: '32px', display: 'flex', gap: '24px', alignItems: 'flex-start' }}>
-              <div style={{ background: 'rgba(16,185,129,0.1)', padding: '16px', borderRadius: '12px' }}>
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--primary-accent)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-              </div>
-              <div>
-                <h3 style={{ fontSize: '20px', marginBottom: '8px' }}>WhatsApp</h3>
-                <a href="https://web.whatsapp.com/send?phone=+971559103175&text=Hello%21" target="_blank" rel="noreferrer" style={{ color: 'var(--text-secondary)', lineHeight: '1.6', textDecoration: 'none', display: 'inline-block', padding: '8px 16px', background: 'rgba(16,185,129,0.1)', borderRadius: '8px', color: 'var(--primary-accent)', fontWeight: 500 }}>
-                  Chat with us instantly
-                </a>
-              </div>
-            </div>
+
             
             <div className="glass-panel" style={{ padding: '32px', display: 'flex', gap: '24px', alignItems: 'flex-start' }}>
               <div style={{ background: 'rgba(16,185,129,0.1)', padding: '16px', borderRadius: '12px' }}>

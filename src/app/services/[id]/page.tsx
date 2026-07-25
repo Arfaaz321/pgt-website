@@ -18,6 +18,12 @@ const iconMap: Record<string, React.ElementType> = {
   "Settings": Settings
 };
 
+export async function generateStaticParams() {
+  return servicesData.map((service) => ({
+    id: service.id,
+  }));
+}
+
 export default function ServiceDetail({ params }: { params: { id: string } }) {
   const service = servicesData.find(s => s.id === params.id);
 
