@@ -21,7 +21,7 @@ const landCoordinates = [
 ];
 
 export default function InteractiveGlobe() {
-  const globeEl = useRef<any>();
+  const globeEl = useRef<any>(null);
   const [isClient, setIsClient] = useState(false);
 
   useEffect(() => {
